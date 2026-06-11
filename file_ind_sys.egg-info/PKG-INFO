@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: file_ind_sys
+Version: 0.2.0
+Summary: Linux File Indexing System — rich metadata, icons, search, FUSE, D-Bus
+Requires-Python: >=3.10
+Requires-Dist: python-magic>=0.4.27
+Requires-Dist: dasbus>=1.7
+Requires-Dist: PyGObject>=3.56
+Requires-Dist: fusepy>=3.0
+Provides-Extra: image
+Requires-Dist: Pillow>=10.0; extra == "image"
+Provides-Extra: audio
+Requires-Dist: mutagen>=1.47; extra == "audio"
+Provides-Extra: pdf
+Requires-Dist: pypdf>=4.0; extra == "pdf"
+Provides-Extra: docx
+Requires-Dist: python-docx>=1.1; extra == "docx"
+Provides-Extra: watch
+Requires-Dist: inotify>=0.2.10; extra == "watch"
+Provides-Extra: full
+Requires-Dist: Pillow>=10.0; extra == "full"
+Requires-Dist: mutagen>=1.47; extra == "full"
+Requires-Dist: pypdf>=4.0; extra == "full"
+Requires-Dist: python-docx>=1.1; extra == "full"
+Requires-Dist: inotify>=0.2.10; extra == "full"
