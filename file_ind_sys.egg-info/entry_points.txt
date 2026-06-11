@@ -1,2 +1,0 @@
-[console_scripts]
-file-index = file_ind_sys.cli:main

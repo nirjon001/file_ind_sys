@@ -1,7 +1,0 @@
-pyproject.toml
-file_ind_sys.egg-info/PKG-INFO
-file_ind_sys.egg-info/SOURCES.txt
-file_ind_sys.egg-info/dependency_links.txt
-file_ind_sys.egg-info/entry_points.txt
-file_ind_sys.egg-info/requires.txt
-file_ind_sys.egg-info/top_level.txt

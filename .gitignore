@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+*.egg
+.DS_Store
+*.db
+*.swp
+*.swo
+*~
+.cache/
